@@ -1,5 +1,3 @@
-# Tiles
-
 Tiles are the main assets, to be placed by the player. Placing them in the right strategic allows to win over the opponent by forstering more resources and allowing more humans to growth.
 
 ## Variation
