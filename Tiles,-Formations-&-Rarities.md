@@ -49,7 +49,7 @@ The home tile is the only tile that is not being used in formations. The Rarity 
 
 A formation is a pattern represented in the honeycomb structure of 7 hexagon tiles.
 
-![image](https://github.com/SubstrateGaming/hackathon-2023-winter/assets/17710198/b5d623fa-9bea-49c8-b4c6-0e99d837ca51)
+![image](https://github.com/SubstrateGaming/hackathon-2023-winter/assets/17710198/c07ae79d-9223-4ed5-a837-78a264010622)
 
 TBD
 
