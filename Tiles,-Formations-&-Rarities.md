@@ -4,21 +4,19 @@ Tiles are the main assets, to be placed by the player. Placing them in the right
 
 There are 8 variations of tiles.
 
-`    public enum TileType`
-    `{`
-        `Empty = 0,`
-        `Home = 1,`
-        `Grass = 2,`
-        `Water = 3,`
-        `Mountain = 4,`
-        `Forest = 5,`
-        `Desert = 6,`
-        `Cave = 7,`
-    `}`
+* Empty
+* Home
+* Grass
+* Water
+* Mountain
+* Forest
+* Desert
+* Cave
 
 ## Resources
 
 **Empty**
+The empty tile has no resources allocated, it only offers a place where a player can allocate a tile.
 
 **Home**
 - Primary Resource: Human
