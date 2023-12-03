@@ -42,25 +42,25 @@ The home tile is the only tile that is not being used in formations. The Rarity 
   *  Legendary: 9 Humans
 
 **Grass**
-- 1. Resource: Food (+1 Food per Round)
+- Primary Resource: Food (+1 Food per Round)
 
 **Water**
-- 1. Resource: Water (+1 Water per Round)
+- Primary Resource: Water (+1 Water per Round)
 
 **Mountain**
-- 1. Resource: Stone (+1 Stone per Round)
+- Primary Resource: Stone (+1 Stone per Round)
 
 **Forest** 
-- 1. Resource: Wood (+0.5 Wood per Round)
-- 2. Resource: Food (+0.5 Food per Round)
+- Primary Resource: Wood (+0.5 Wood per Round)
+- Secondary Resource: Food (+0.5 Food per Round)
 
 **Desert**
-- 1. Resource: Gold (+0.5 Goldper Round)
-- 2. Resource: Water (-1 Water per Round)
+- Primary Resource: Gold (+0.5 Goldper Round)
+- Secondary Resource: Water (-1 Water per Round)
 
 **Cave**
-- 1. Resource: Gold (+0.5 Gold per Round)
-- 2. Resource: Wood (-0.5 Wood per Round)
+- Primary Resource: Gold (+0.5 Gold per Round)
+- Secondary Resource: Wood (-0.5 Wood per Round)
 
 # Formations
 
