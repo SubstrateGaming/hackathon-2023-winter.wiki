@@ -17,7 +17,7 @@ There are 8 variations of tiles.
 
 ## Resources
 
-There are a few resources, they mostly are related to certain tiles and can be acquired in different ways.
+There are a few resources, that mostly are related to certain tiles and can be acquired in different ways.
 
 * Mana
 * Humans
@@ -27,12 +27,19 @@ There are a few resources, they mostly are related to certain tiles and can be a
 * Stone
 * Gold
 
+## Tiles & Resources
+
 **Empty**
 The empty tile has no resources allocated, it only offers a place where a player can allocate a tile.
 
 **Home**
-- Primary Resource: Human
 The home tile is the only tile that is not being used in formations. The Rarity of the Home tile decides how many Humnans it can take.
+* Primary Resource: Human
+* Rarity: limits the max. amount of Humans living in that home.
+  *  Normal: 1 Human
+  *  Rare: 3 Human
+  *  Epic: 6 Human
+  *  Legendary: 9 Humans
 
 **Grass**
 - 1. Resource: Food (+1 Food per Round)
