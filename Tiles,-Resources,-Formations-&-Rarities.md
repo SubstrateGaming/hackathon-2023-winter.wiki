@@ -44,25 +44,40 @@ The home tile is the only tile that is not being used in formations. The Rarity 
   * Mana: 1 + (Humans / 3)
 
 **Grass**
-- Primary Resource: Food (+1 Food per Round)
+* Primary Resource: Food
+* Per Round
+  * Food: 1
 
 **Water**
-- Primary Resource: Water (+1 Water per Round)
+* Primary Resource: Water
+* Per Round
+  * Water: 1
 
 **Mountain**
-- Primary Resource: Stone (+1 Stone per Round)
+* Primary Resource: Stone
+* Secondary Resource: Water
+* Per Round
+  * Stone: Needs Humans to Harvest
 
 **Forest** 
-- Primary Resource: Wood (+0.5 Wood per Round)
-- Secondary Resource: Food (+0.5 Food per Round)
+* Primary Resource: Wood
+* Secondary Resource: Food
+* Per Round
+  * Wood: Needs Humans to Harvest
+  * Food: Needs Humans to Hunt
 
 **Desert**
-- Primary Resource: Gold (+0.5 Goldper Round)
-- Secondary Resource: Water (-1 Water per Round)
+* Primary Resource: ?
+* Secondary Resource: Gold
+* Negative Resource: Water
+* Per Round
+  * Water: -1
 
 **Cave**
-- Primary Resource: Gold (+0.5 Gold per Round)
-- Secondary Resource: Wood (-0.5 Wood per Round)
+* Primary Resource: Stone
+* Secondary Resource: Gold
+* Per Round
+  * Gold: Needs Humans to Harvest
 
 # Formations
 
