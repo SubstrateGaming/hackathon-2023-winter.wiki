@@ -17,6 +17,16 @@ There are 8 variations of tiles.
 
 ## Resources
 
+There are a few resources, they mostly are related to certain tiles and can be acquired in different ways.
+
+* Mana
+* Humans
+* Water
+* Food
+* Wood
+* Stone
+* Gold
+
 **Empty**
 The empty tile has no resources allocated, it only offers a place where a player can allocate a tile.
 
